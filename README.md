@@ -8,7 +8,7 @@ Reach me on:
 
 My profile in LinkedIn 💼[Linkedln - @bhagyashridhavale](https://www.linkedin.com/in/bhagyashri-dhavale-73625a252/)
 
-My contribution in Data Science in Kaggle🖥💻[Kaggle - @bhagyashridhavale](https://www.kaggle.com/bhagyashridhavale)
+My Portfolio🖥💻[Kaggle - @bhagyashridhavale](https://bhagyashri.bgwebstudio.com/)
 
 
 <img src="https://github-readme-stats.vercel.app/api?username=bhagyashridhavale&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515">
