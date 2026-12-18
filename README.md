@@ -1,36 +1,37 @@
 # 👋 Hi, I'm Bhagyashri Dhavale
 
-### WordPress Website Designer | Graphic Designer | Digital Marketing Specialist
+### 🌐 Web Designer | WordPress Developer
 
-Welcome to my GitHub Portfolio! 🚀
+I create modern, responsive, and user-friendly websites for businesses and brands.
 
-I am a passionate digital professional who helps businesses build a strong online presence through creative website design, graphic design, and digital marketing solutions.
+## 💫 About Me
 
-I enjoy combining creativity and technology to develop attractive, responsive, and user-friendly digital experiences.
+- 🌐 Passionate about Web Design & WordPress Development.
+- 💻 Interested in creating responsive websites.
+- 🎨 Love creative design and user-friendly interfaces.
+- 🚀 Focused on building professional business websites.
+- 🤝 Open to freelance projects and collaborations.
 
----
+## 🛠️ Skills & Technologies
 
-## 🌟 About Me
+- **Web Development:** HTML, CSS, WordPress
+- **Design:** UI/UX, Canva, Graphic Design
+- **Tools:** Git, GitHub, VS Code
+- **Other Interests:** Python, SQL, Data Analysis
 
-- 💻 WordPress Website Designer
-- 🎨 Graphic Designer & Creative Thinker
-- 📈 Digital Marketing Specialist
-- 🐍 Python & Data Science Enthusiast
-- 🌍 Interested in working with global businesses
-- 🚀 Founder of BG Web Studio
+## 📁 My Projects
 
----
+Explore my projects, practical work, and experiments here:
 
-## 💼 What I Can Do For You
+📌 [View My Projects Repository](https://github.com/bhagyashridhavale/My_project)
 
-- WordPress Business Website Design
-- Corporate & Industrial Website Design
-- Website Redesign & Optimization
-- E-commerce Website Development
-- Landing Page Design
-- Logo & Brand Identity Design
-- Social Media Graphic Design
-- Digital Marketing & SEO
+## 🎯 My Goals
+
+- Create modern and professional websites.
+- Improve WordPress development skills.
+- Learn new web technologies.
+- Build creative digital experiences.
+
 ## 🌍 Let's Connect
 
 I am open to freelance projects, collaborations, and international business opportunities.
